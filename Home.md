@@ -16,3 +16,5 @@
 RLS polls for changes in either the strip or logo channel and changes the values of the LEDs accordingly.  After a set timeout time has elapsed since the last channel write, the LEDs change back to a set lower intensity default color.
 
 To compile the code you must have the [ArduinoRC library](https://github.com/CMU-Robotics-Club/arduinorc) and [Adafruit NeoPixel Library](https://github.com/adafruit/Adafruit_NeoPixel) installed.
+
+The device is netreg'd for CMU's network under the RC account as `rls0`.  
